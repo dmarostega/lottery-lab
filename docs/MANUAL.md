@@ -1,41 +1,101 @@
-# Manual do Proposta Fácil
+# Manual — LotteryLab
 
 ## Visão geral
 
-O Proposta Fácil ajuda profissionais autônomos e pequenos negócios a criar propostas comerciais, controlar status e enviar um link público para o cliente aprovar ou recusar.
+O LotteryLab é um sistema experimental para estudo estatístico, histórico de resultados e geração de jogos para loterias.
 
-## Como cadastrar clientes
+O sistema é voltado para entretenimento, organização e análise estatística.
 
-1. Acesse a área autenticada.
-2. Abra `Clientes`.
-3. Informe nome, e-mail, telefone, documento, endereço e observações.
-4. Salve. Clientes ficam isolados por usuário.
+## Aviso importante
 
-## Como criar propostas
+O LotteryLab não garante premiações, não prevê resultados e não aumenta de forma garantida as chances de ganho.
 
-1. Abra `Propostas` e selecione um cliente.
-2. Defina título, descrição, validade, observações e condições comerciais.
-3. Adicione itens com descrição, quantidade e valor unitário.
-4. Opcionalmente informe desconto.
-5. O sistema calcula subtotal e total e valida o limite do plano.
+A geração de jogos é experimental e baseada em filtros, histórico e critérios estatísticos configuráveis.
 
-## Como enviar link público
+## Modalidades
 
-Ao criar a proposta, o sistema gera um token público seguro. Envie a URL `/p/{token}` ao cliente. O cliente não precisa de login para visualizar, aprovar ou recusar.
+O sistema poderá permitir o cadastro e gerenciamento de modalidades de loteria.
 
-## Como funcionam os planos
+Cada modalidade poderá conter:
 
-- **Gratuito**: até 3 propostas por mês, sem logo personalizada.
-- **Pro**: até 50 propostas por mês e PDF.
-- **Plus**: propostas ilimitadas, PDF e logo personalizada.
+- Nome
+- Quantidade total de números
+- Quantidade de números sorteados
+- Quantidade mínima de números por jogo
+- Quantidade máxima de números por jogo
+- Status ativo/inativo
 
-Pagamentos não estão implementados no MVP. O plano é alterado manualmente pelo admin.
+## Concursos
 
-## Como o admin gerencia usuários e planos
+Nesta área será possível cadastrar e listar concursos.
 
-A área `/admin` exige role `admin`. O admin pode:
+Cada concurso poderá conter:
 
-- Criar, editar e desativar planos.
-- Listar usuários, ativar/desativar e alterar plano manualmente.
-- Atualizar configurações globais do aplicativo.
-- Consultar relatório básico de usuários, usuários por plano, propostas criadas e aprovadas.
+- Modalidade
+- Número do concurso
+- Data do sorteio
+- Status
+
+## Resultados
+
+Nesta área será possível cadastrar ou consultar os resultados dos concursos.
+
+Cada resultado poderá conter:
+
+- Concurso
+- Números sorteados
+- Origem do resultado
+- Data de cadastro
+
+## Estudos estatísticos
+
+O sistema poderá apresentar estudos como:
+
+- Frequência dos números
+- Atrasos
+- Pares e ímpares
+- Números primos
+- Soma dos jogos
+- Faixas de soma
+- Repetição com concurso anterior
+- Sequências
+- Distribuições por faixas
+
+## Gerador experimental
+
+O gerador poderá criar jogos com filtros configuráveis.
+
+Filtros previstos:
+
+- Modalidade
+- Quantidade de jogos
+- Quantidade de números por jogo
+- Pares/ímpares
+- Primos
+- Soma mínima e máxima
+- Sequência máxima
+- Evitar jogos já sorteados
+- Diversidade entre jogos
+
+## Histórico de jogos
+
+O sistema poderá manter histórico de jogos gerados pelo usuário.
+
+## Planos
+
+O sistema terá plano gratuito e planos pagos configuráveis pelo painel admin.
+
+## Painel admin
+
+O admin poderá gerenciar:
+
+- Usuários
+- Planos
+- Configurações globais
+- Modalidades
+- Concursos
+- Resultados
+
+## Observação
+
+Este manual será atualizado conforme o desenvolvimento evoluir.

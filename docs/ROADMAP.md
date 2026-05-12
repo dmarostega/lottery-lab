@@ -1,31 +1,58 @@
-# Roadmap do Proposta Fácil
 
-## Fase 1 — MVP base ✅
+---
 
-- [x] Estrutura Laravel 13 com Vue 3, TypeScript, Tailwind e Vite.
-- [x] Entidades principais: usuários, planos, clientes, serviços, propostas, itens, tokens públicos e configurações.
-- [x] Seeders para admin, planos iniciais e configurações.
-- [x] Services para criação de propostas, limites de plano e aprovação pública.
-- [x] Policies e middleware admin.
-- [x] Páginas públicas com SEO básico, robots.txt e sitemap.xml.
-- [x] Testes mínimos de proposta, limite gratuito, aprovação pública e admin protegido.
+## `docs/ROADMAP.md`
 
-## Fase 2 — Experiência do usuário
+```md
+# Roadmap — LotteryLab
 
-- [ ] Telas Inertia completas para CRUDs autenticados.
-- [ ] Upload de logo com validação por plano.
-- [ ] Editor visual de proposta e pré-visualização.
-- [ ] E-mails transacionais para envio e aprovação.
+## Fase 1 — MVP
 
-## Fase 3 — Documentos e automações
+- [ ] Criar autenticação
+- [ ] Criar dashboard
+- [ ] Criar CRUD de modalidades
+- [ ] Criar CRUD de concursos
+- [ ] Criar CRUD de resultados
+- [ ] Criar estudos básicos de frequência
+- [ ] Criar estudos básicos de atrasos
+- [ ] Criar estudos de pares/ímpares
+- [ ] Criar gerador experimental simples
+- [ ] Criar histórico de jogos gerados
+- [ ] Criar painel admin
+- [ ] Criar CRUD de planos
+- [ ] Criar controle de limites por plano
+- [ ] Criar páginas públicas
+- [ ] Criar SEO básico
+- [ ] Criar aviso de responsabilidade
+- [ ] Criar robots.txt
+- [ ] Criar sitemap.xml
 
-- [ ] Gerador PDF real com template personalizável.
-- [ ] Histórico de eventos da proposta.
-- [ ] Notificações quando cliente visualizar, aprovar ou recusar.
+## Fase 2 — Melhorias
 
-## Fase 4 — Cobrança futura
+- [ ] Estudos de primos
+- [ ] Estudos de soma
+- [ ] Faixas de soma
+- [ ] Repetição com concurso anterior
+- [ ] Sequências
+- [ ] Diversidade entre jogos gerados
+- [ ] Exportação de jogos
+- [ ] Relatórios estatísticos
+- [ ] Personalização de cores e logo
 
-- [ ] Integração Pix/checkout.
-- [ ] Portal de assinatura.
-- [ ] Webhooks de pagamento.
-- [ ] Métricas SaaS avançadas.
+## Fase 3 — Monetização
+
+- [ ] Plano gratuito
+- [ ] Planos pagos
+- [ ] Controle manual de assinaturas
+- [ ] Integração futura com Pix
+- [ ] Integração futura com checkout externo
+
+## Fase 4 — Evolução
+
+- [ ] Sincronização automática de resultados
+- [ ] Commands de importação
+- [ ] Scheduler
+- [ ] Ranking de jogos por critérios estatísticos
+- [ ] Comparador de jogos
+- [ ] Testador retrospectivo
+- [ ] Dashboard avançado
